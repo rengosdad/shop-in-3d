@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Xưởng In 3D</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Bricolage+Grotesque:opsz,wght@12..96,700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body style="margin:0">
+<div class="wrap">
+<header><span id="brand"></span><a class="btn" href="#dat-hang">Giỏ hàng (<span id="count">0</span>)</a></header>
+<section class="hero">
+ <div><h1>Đồ in 3D, in từng lớp theo màu bạn chọn</h1>
+ <p>Đồ trang trí, phụ kiện bàn làm việc và quà nhỏ bằng nhựa PLA. Chọn mẫu, chọn màu, gửi đơn cho shop.</p>
+ <a class="btn" href="#san-pham">Xem sản phẩm</a></div>
+ <div class="bed"><img id="heroImg" alt="Sản phẩm nổi bật"></div>
+</section>
+<h2 id="san-pham">Sản phẩm</h2>
+<div class="grid" id="grid"></div>
+<h2 id="dat-hang">Đặt hàng</h2>
+<div class="order">
+ <div class="item"><h3>Giỏ hàng</h3><div id="cart"></div><div class="row"><span>Tạm tính</span><span class="price" id="total"></span></div><p class="mute">Chưa gồm phí giao hàng.</p></div>
+ <div class="item"><h3>Thông tin nhận hàng</h3>
+  <form id="form">
+   <label>Họ tên<input id="name" required autocomplete="name"></label>
+   <label>Số điện thoại<input id="phone" type="tel" required autocomplete="tel"></label>
+   <label>Địa chỉ<input id="addr" required autocomplete="street-address"></label>
+   <label>Ghi chú<textarea id="note" rows="2" placeholder="Ví dụ: khắc tên, đổi kích thước"></textarea></label>
+   <button>Tạo nội dung đơn hàng</button>
+   <p class="mute" id="msg" role="status"></p>
+  </form>
+  <div id="result" hidden><div id="out"></div><button id="copy" type="button">Chép đơn hàng</button>
+  <p class="mute" id="send" role="status"></p></div>
+ </div>
+</div>
+</div>
+<!-- Giữ đúng thứ tự các file -->
+<script src="js/config.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/products.js"></script>
+<script src="js/order.js"></script>
+</body>
+</html>

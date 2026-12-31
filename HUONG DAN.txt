@@ -1,0 +1,19 @@
+CẤU TRÚC
+index.html       Khung trang
+css/style.css    Giao diện, màu, bố cục
+js/config.js     Tên shop, số Zalo, sản phẩm, giá, màu (sửa ở đây)
+js/products.js   Hiển thị sản phẩm và 3 ảnh
+js/cart.js       Giỏ hàng
+js/order.js      Tạo và chép đơn hàng
+images/          Ảnh, mỗi mục một thư mục
+
+ĐỔI ẢNH
+Chép ảnh của bạn vào đúng thư mục và đặt tên 1.jpg, 2.jpg, 3.jpg (ghi đè ảnh mẫu).
+binh = Bình hoa xoắn      chau = Chậu cây mini     den = Đèn ngủ tròn
+dt = Giá đỡ điện thoại    day = Kẹp gom dây        moc = Móc khóa khắc tên
+Ảnh nên theo tỉ lệ ngang 4:3 (ví dụ 1200 x 900), nếu không sẽ bị cắt bớt cạnh.
+Ảnh 1.jpg của mục "binh" cũng là ảnh lớn ở đầu trang.
+Đuôi file phải đúng là .jpg. Ảnh .png hoặc .heic cần đổi sang .jpg trước.
+
+XEM THỬ
+Giải nén rồi bấm đúp vào index.html.
